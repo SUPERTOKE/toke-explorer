@@ -1,7 +1,7 @@
 {
   "dataset": "holders",
   "version": "v1",
-  "as_of": "2026-11-28T07:20:06Z",
+  "as_of": "2026-11-28T17:46:18Z",
   "chain": "solana-mainnet",
   "source": {
     "derived_from": [
@@ -20,8 +20,8 @@
   "data": [
     {
       "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
-      "balance": 81036808.382,
-      "pct": 19.294475,
+      "balance": 81044218.195,
+      "pct": 19.296239,
       "rank": 1,
       "type": "lp",
       "type_basis": "Meteora DYN2 SOL pool -- liquidity, not a personal holder",
@@ -235,8 +235,8 @@
       "pair": null,
       "sns": "reverend.skr",
       "domains": [
-        "reverendreilly.sol",
-        "reverend.skr"
+        "reverend.skr",
+        "reverendreilly.sol"
       ],
       "badges": [
         "mcwhale",
@@ -757,8 +757,8 @@
     },
     {
       "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
-      "balance": 3279862.828,
-      "pct": 0.78092,
+      "balance": 3272453.015,
+      "pct": 0.779155,
       "rank": 29,
       "type": "lp",
       "type_basis": "Raydium — Raydium AMM v4 authority -- liquidity, not a personal holder",
