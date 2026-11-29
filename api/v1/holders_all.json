@@ -1,7 +1,7 @@
 {
   "dataset": "holders_all",
   "version": "v1",
-  "as_of": "2026-11-29T05:53:12Z",
+  "as_of": "2026-11-29T18:28:49Z",
   "chain": "solana-mainnet",
   "source": {
     "derived_from": [
@@ -20,8 +20,8 @@
   "data": [
     {
       "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
-      "balance": 81044218.195,
-      "pct": 19.296239,
+      "balance": 81026610.91,
+      "pct": 19.292047,
       "rank": 1,
       "type": "lp",
       "sns": null,
@@ -632,8 +632,8 @@
     },
     {
       "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
-      "balance": 3272318.993,
-      "pct": 0.779123,
+      "balance": 3289232.615,
+      "pct": 0.78315,
       "rank": 29,
       "type": "lp",
       "sns": null,
@@ -1440,8 +1440,8 @@
     },
     {
       "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
-      "balance": 156213.076,
-      "pct": 0.037194,
+      "balance": 156906.739,
+      "pct": 0.037359,
       "rank": 72,
       "type": "lp",
       "sns": null,
