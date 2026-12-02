@@ -1,10 +1,10 @@
 {
  "dataset": "prospectus",
  "version": "v1",
- "as_of": "2026-12-01T02:30:02Z",
+ "as_of": "2026-12-02T08:28:10Z",
  "chain": "solana-mainnet",
  "visibility": "l2",
- "generated": "2026-12-01T02:46:43Z",
+ "generated": "2026-12-02T11:01:57Z",
  "source": {
   "pipeline": "build_prospectus.py",
   "inputs": [
@@ -45,17 +45,17 @@
   "token_as_of": null
  },
  "holders": {
-  "universe": 22762,
-  "holders": 12940,
+  "universe": 22763,
+  "holders": 12938,
   "with_domains": {
    "total": 325,
    "sol": 275,
    "ans": 77
   },
   "concentration_all": {
-   "top10_pct": 60.98,
-   "top50_pct": 94.35,
-   "top100_pct": 96.44
+   "top10_pct": 60.99,
+   "top50_pct": 94.36,
+   "top100_pct": 96.45
   },
   "concentration_people": {
    "top10_pct": 23.69,
@@ -63,40 +63,40 @@
    "top100_pct": 49.54
   },
   "class_pct": {
-   "liquidity-pool": 38.21,
+   "liquidity-pool": 38.23,
    "treasury-gov": 7.6,
    "program": 1.46,
    "top100-people": 49.54,
-   "rest": 3.18
+   "rest": 3.17
   },
   "class_toke": {
-   "liquidity-pool": 160385134.994,
+   "liquidity-pool": 160432271.757,
    "treasury-gov": 31885911.436,
    "program": 6130580.952,
    "top100-people": 207925191.934,
-   "rest": 13366120.891
+   "rest": 13318984.128
   },
   "growth": {
    "1d": {
     "holders_then": 12940,
     "wallets_then": 22762,
-    "new_wallets": 0,
-    "legs_added": 24,
-    "cutoff": "2026-11-30T02:30:02Z"
+    "new_wallets": 1,
+    "legs_added": 15,
+    "cutoff": "2026-12-01T08:28:10Z"
    },
    "7d": {
-    "holders_then": 12942,
-    "wallets_then": 22754,
-    "new_wallets": 8,
-    "legs_added": 290,
-    "cutoff": "2026-11-24T02:30:02Z"
+    "holders_then": 12941,
+    "wallets_then": 22757,
+    "new_wallets": 6,
+    "legs_added": 237,
+    "cutoff": "2026-11-25T08:28:10Z"
    },
    "30d": {
-    "holders_then": 12945,
+    "holders_then": 12944,
     "wallets_then": 22723,
-    "new_wallets": 39,
-    "legs_added": 1494,
-    "cutoff": "2026-11-01T02:30:02Z"
+    "new_wallets": 40,
+    "legs_added": 1504,
+    "cutoff": "2026-11-02T08:28:10Z"
    }
   }
  },
