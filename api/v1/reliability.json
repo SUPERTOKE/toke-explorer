@@ -3,9 +3,9 @@
   "publish_allowed": true,
   "flow_reconciled": true,
   "scope": "verified: complete wallet listing + exact current balances + freshness + FULL transfer-flow reconciliation (every wallet's net flow == its on-chain balance).",
-  "generated": "2026-12-02T11:02:05.603424Z",
-  "as_of": "2026-12-02T08:28:10Z",
-  "lag_hours": 2.53,
+  "generated": "2026-12-03T15:11:21.143101Z",
+  "as_of": "2026-12-03T14:39:40Z",
+  "lag_hours": 0.5,
   "gating": [
     {
       "check": "I1 genesis mint",
