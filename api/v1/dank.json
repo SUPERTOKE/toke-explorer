@@ -1,7 +1,7 @@
 {
   "dataset": "dank",
   "version": "v1",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "chain": "solana-mainnet",
   "source": {
     "confidence": "confirmed",
