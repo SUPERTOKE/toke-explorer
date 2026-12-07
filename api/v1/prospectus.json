@@ -1,10 +1,10 @@
 {
  "dataset": "prospectus",
  "version": "v1",
- "as_of": "2026-12-06T16:32:31Z",
+ "as_of": "2026-12-07T08:30:31Z",
  "chain": "solana-mainnet",
  "visibility": "l2",
- "generated": "2026-12-06T20:46:31Z",
+ "generated": "2026-12-07T08:42:06Z",
  "source": {
   "pipeline": "build_prospectus.py",
   "inputs": [
@@ -32,7 +32,7 @@
   "symbol": "TOKE",
   "decimals": 3,
   "max_supply": 420000069.0,
-  "current_supply": 419692711.996,
+  "current_supply": 419692291.306,
   "burned": 301673.04,
   "burned_pct": 0.0718,
   "authorities": {
@@ -46,7 +46,7 @@
  },
  "holders": {
   "universe": 22778,
-  "holders": 12917,
+  "holders": 12916,
   "with_domains": {
    "total": 325,
    "sol": 275,
@@ -74,29 +74,29 @@
    "treasury-gov": 31885911.436,
    "program": 6130580.952,
    "top100-people": 207925191.934,
-   "rest": 13298505.059
+   "rest": 13298084.369
   },
   "growth": {
    "1d": {
-    "holders_then": 12917,
+    "holders_then": 12916,
     "wallets_then": 22778,
     "new_wallets": 0,
-    "legs_added": 167,
-    "cutoff": "2026-12-05T16:32:31Z"
+    "legs_added": 83,
+    "cutoff": "2026-12-06T08:30:31Z"
    },
    "7d": {
-    "holders_then": 12939,
+    "holders_then": 12938,
     "wallets_then": 22762,
     "new_wallets": 16,
     "legs_added": 953,
-    "cutoff": "2026-11-29T16:32:31Z"
+    "cutoff": "2026-11-30T08:30:31Z"
    },
    "30d": {
-    "holders_then": 12942,
+    "holders_then": 12941,
     "wallets_then": 22729,
     "new_wallets": 49,
-    "legs_added": 2248,
-    "cutoff": "2026-11-06T16:32:31Z"
+    "legs_added": 2260,
+    "cutoff": "2026-11-07T08:30:31Z"
    }
   }
  },
