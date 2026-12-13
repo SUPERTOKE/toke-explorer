@@ -1,11 +1,11 @@
 {
   "gate_a": "GREEN",
   "publish_allowed": true,
-  "flow_reconciled": true,
-  "scope": "verified: complete wallet listing + exact current balances + freshness + FULL transfer-flow reconciliation (every wallet's net flow == its on-chain balance).",
-  "generated": "2026-12-12T06:00:45.816912Z",
-  "as_of": "2026-12-12T04:45:34Z",
-  "lag_hours": 1.22,
+  "flow_reconciled": false,
+  "scope": "verified: complete wallet listing + exact current balances + freshness. DAO/treasury transfer-flow history is a documented, in-progress reconciliation.",
+  "generated": "2026-12-13T05:39:07.939067Z",
+  "as_of": "2026-12-13T00:27:59Z",
+  "lag_hours": 4.23,
   "gating": [
     {
       "check": "I1 genesis mint",
@@ -39,7 +39,7 @@
     },
     {
       "check": "I3 flow-history (DAO/vault)",
-      "note": "0.5633% of supply documented as Helius-decode limited"
+      "note": "1.2279% of supply documented as Helius-decode limited"
     }
   ],
   "punch_list": []

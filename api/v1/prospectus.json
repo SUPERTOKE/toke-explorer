@@ -1,10 +1,10 @@
 {
  "dataset": "prospectus",
  "version": "v1",
- "as_of": "2026-12-12T04:45:34Z",
+ "as_of": "2026-12-13T00:27:59Z",
  "chain": "solana-mainnet",
  "visibility": "l2",
- "generated": "2026-12-12T06:00:40Z",
+ "generated": "2026-12-13T05:39:02Z",
  "source": {
   "pipeline": "build_prospectus.py",
   "inputs": [
@@ -45,7 +45,7 @@
   "token_as_of": null
  },
  "holders": {
-  "universe": 22784,
+  "universe": 22788,
   "holders": 12913,
   "with_domains": {
    "total": 325,
@@ -53,50 +53,50 @@
    "ans": 77
   },
   "concentration_all": {
-   "top10_pct": 61.0,
+   "top10_pct": 60.6,
    "top50_pct": 94.36,
    "top100_pct": 96.45
   },
   "concentration_people": {
    "top10_pct": 23.69,
-   "top50_pct": 48.22,
-   "top100_pct": 49.54
+   "top50_pct": 48.63,
+   "top100_pct": 49.95
   },
   "class_pct": {
-   "liquidity-pool": 38.23,
+   "liquidity-pool": 37.82,
    "treasury-gov": 7.6,
    "program": 1.46,
-   "top100-people": 49.54,
+   "top100-people": 49.95,
    "rest": 3.17
   },
   "class_toke": {
-   "liquidity-pool": 160454587.292,
+   "liquidity-pool": 158740370.567,
    "treasury-gov": 31885911.436,
    "program": 6130580.952,
-   "top100-people": 207925191.934,
+   "top100-people": 209639408.659,
    "rest": 13295599.002
   },
   "growth": {
    "1d": {
     "holders_then": 12913,
-    "wallets_then": 22783,
+    "wallets_then": 22787,
     "new_wallets": 1,
-    "legs_added": 52,
-    "cutoff": "2026-12-11T04:45:34Z"
+    "legs_added": 62,
+    "cutoff": "2026-12-12T00:27:59Z"
    },
    "7d": {
     "holders_then": 12915,
     "wallets_then": 22778,
-    "new_wallets": 6,
-    "legs_added": 586,
-    "cutoff": "2026-12-05T04:45:34Z"
+    "new_wallets": 10,
+    "legs_added": 442,
+    "cutoff": "2026-12-06T00:27:59Z"
    },
    "30d": {
     "holders_then": 12940,
-    "wallets_then": 22738,
-    "new_wallets": 46,
-    "legs_added": 2353,
-    "cutoff": "2026-11-12T04:45:34Z"
+    "wallets_then": 22740,
+    "new_wallets": 48,
+    "legs_added": 2388,
+    "cutoff": "2026-11-13T00:27:59Z"
    }
   }
  },
