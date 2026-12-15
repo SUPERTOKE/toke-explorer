@@ -1,10 +1,10 @@
 {
  "dataset": "prospectus",
  "version": "v1",
- "as_of": "2026-12-14T02:03:54Z",
+ "as_of": "2026-12-15T09:16:52Z",
  "chain": "solana-mainnet",
  "visibility": "l2",
- "generated": "2026-12-14T04:01:24Z",
+ "generated": "2026-12-15T10:12:52Z",
  "source": {
   "pipeline": "build_prospectus.py",
   "inputs": [
@@ -32,7 +32,7 @@
   "symbol": "TOKE",
   "decimals": 3,
   "max_supply": 420000069.0,
-  "current_supply": 419691870.616,
+  "current_supply": 419691868.68,
   "burned": 301673.04,
   "burned_pct": 0.0718,
   "authorities": {
@@ -45,58 +45,58 @@
   "token_as_of": null
  },
  "holders": {
-  "universe": 22788,
-  "holders": 12913,
+  "universe": 22800,
+  "holders": 12921,
   "with_domains": {
    "total": 325,
    "sol": 275,
    "ans": 77
   },
   "concentration_all": {
-   "top10_pct": 60.61,
-   "top50_pct": 94.36,
-   "top100_pct": 96.45
+   "top10_pct": 60.24,
+   "top50_pct": 94.04,
+   "top100_pct": 96.25
   },
   "concentration_people": {
    "top10_pct": 23.69,
-   "top50_pct": 48.63,
-   "top100_pct": 49.95
+   "top50_pct": 48.68,
+   "top100_pct": 50.16
   },
   "class_pct": {
-   "liquidity-pool": 37.82,
+   "liquidity-pool": 37.45,
    "treasury-gov": 7.6,
    "program": 1.46,
-   "top100-people": 49.95,
-   "rest": 3.17
+   "top100-people": 50.16,
+   "rest": 3.34
   },
   "class_toke": {
-   "liquidity-pool": 158740370.567,
+   "liquidity-pool": 157165286.751,
    "treasury-gov": 31885911.436,
    "program": 6130580.952,
-   "top100-people": 209639408.659,
-   "rest": 13295599.002
+   "top100-people": 210505255.855,
+   "rest": 14004833.686
   },
   "growth": {
    "1d": {
     "holders_then": 12913,
     "wallets_then": 22788,
-    "new_wallets": 0,
-    "legs_added": 20,
-    "cutoff": "2026-12-13T02:03:54Z"
+    "new_wallets": 12,
+    "legs_added": 130,
+    "cutoff": "2026-12-14T09:16:52Z"
    },
    "7d": {
     "holders_then": 12915,
-    "wallets_then": 22778,
-    "new_wallets": 10,
-    "legs_added": 331,
-    "cutoff": "2026-12-07T02:03:54Z"
+    "wallets_then": 22780,
+    "new_wallets": 20,
+    "legs_added": 403,
+    "cutoff": "2026-12-08T09:16:52Z"
    },
    "30d": {
     "holders_then": 12940,
-    "wallets_then": 22741,
-    "new_wallets": 47,
-    "legs_added": 2305,
-    "cutoff": "2026-11-14T02:03:54Z"
+    "wallets_then": 22742,
+    "new_wallets": 58,
+    "legs_added": 2212,
+    "cutoff": "2026-11-15T09:16:52Z"
    }
   }
  },
