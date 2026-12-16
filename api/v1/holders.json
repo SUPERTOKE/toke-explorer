@@ -1,7 +1,7 @@
 {
   "dataset": "holders",
   "version": "v1",
-  "as_of": "2026-12-16T01:20:32Z",
+  "as_of": "2026-12-16T19:54:20Z",
   "chain": "solana-mainnet",
   "source": {
     "derived_from": [
@@ -20,8 +20,8 @@
   "data": [
     {
       "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
-      "balance": 77964799.778,
-      "pct": 18.563045,
+      "balance": 77983912.786,
+      "pct": 18.567595,
       "rank": 1,
       "type": "lp",
       "type_basis": "Meteora DYN2 SOL pool -- liquidity, not a personal holder",
@@ -779,8 +779,8 @@
     },
     {
       "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
-      "balance": 3134354.978,
-      "pct": 0.746275,
+      "balance": 3121486.154,
+      "pct": 0.743211,
       "rank": 30,
       "type": "lp",
       "type_basis": "Raydium — Raydium AMM v4 authority -- liquidity, not a personal holder",
@@ -1330,8 +1330,8 @@
     },
     {
       "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
-      "balance": 151307.736,
-      "pct": 0.036026,
+      "balance": 150729.754,
+      "pct": 0.035888,
       "rank": 53,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
@@ -1973,34 +1973,10 @@
       }
     },
     {
-      "address": "69yhtoJR4JYPPABZcSNkzuqbaFbwHsCkja1sP1Q2aVT5",
-      "balance": 4622.265,
-      "pct": 0.001101,
-      "rank": 80,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2024-01-14",
-      "age_days": 1067,
-      "cite": {
-        "type": "account",
-        "ref": "69yhtoJR4JYPPABZcSNkzuqbaFbwHsCkja1sP1Q2aVT5"
-      }
-    },
-    {
       "address": "4hvaFXNEYAy2kMuJK48NkMACoyLQcRW9a69YuspFdmSM",
       "balance": 4408.247,
       "pct": 0.00105,
-      "rank": 81,
+      "rank": 80,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2024,7 +2000,7 @@
       "address": "9SpCKjemGLUhPLPfKFYBU4tG8dRvyZ8gFK18C7Zd2wuV",
       "balance": 3866.112,
       "pct": 0.000921,
-      "rank": 82,
+      "rank": 81,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2050,7 +2026,7 @@
       "address": "yn2hCxLNuG27pafeyBwb3HML4ZvhCQWws1opnq3oSsk",
       "balance": 3417.837,
       "pct": 0.000814,
-      "rank": 83,
+      "rank": 82,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2077,7 +2053,7 @@
       "address": "7WE2YjRvFmT9aGrtHwBDgQqKNhtVpS8SDLqpzyZug4y3",
       "balance": 2716.643,
       "pct": 0.000647,
-      "rank": 84,
+      "rank": 83,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2096,58 +2072,10 @@
       }
     },
     {
-      "address": "HFqp6ErWHY6Uzhj8rFyjYuDya2mXUpYEk8VW75K9PSiY",
-      "balance": 2571.098,
-      "pct": 0.000612,
-      "rank": 85,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2024-01-15",
-      "age_days": 1066,
-      "cite": {
-        "type": "account",
-        "ref": "HFqp6ErWHY6Uzhj8rFyjYuDya2mXUpYEk8VW75K9PSiY"
-      }
-    },
-    {
-      "address": "7iWnBRRhBCiNXXPhqiGzvvBkKrvFSWqqmxRyu9VyYBxE",
-      "balance": 2213.833,
-      "pct": 0.000527,
-      "rank": 86,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2024-01-15",
-      "age_days": 1066,
-      "cite": {
-        "type": "account",
-        "ref": "7iWnBRRhBCiNXXPhqiGzvvBkKrvFSWqqmxRyu9VyYBxE"
-      }
-    },
-    {
       "address": "3oatM7v9eJXwTfqAaKwNkpDQz9fGtBu1QmA8WfRedFRr",
       "balance": 1869.216,
       "pct": 0.000445,
-      "rank": 87,
+      "rank": 84,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2173,7 +2101,7 @@
       "address": "9wpDTYvkSsfXNZv6Ue1ehfH9ocLjk7AkV19B3QXseE3h",
       "balance": 1823.354,
       "pct": 0.000434,
-      "rank": 88,
+      "rank": 85,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2197,7 +2125,7 @@
       "address": "8AsXw6RYpsFPLGn3vrioMEvEL8nGEjVmQvrZyo8EXNqJ",
       "balance": 1712.428,
       "pct": 0.000408,
-      "rank": 89,
+      "rank": 86,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2218,34 +2146,10 @@
       }
     },
     {
-      "address": "3LoAYHuSd7Gh8d7RTFnhvYtiTiefdZ5ByamU42vkzd76",
-      "balance": 1670.328,
-      "pct": 0.000398,
-      "rank": 90,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2024-01-15",
-      "age_days": 1066,
-      "cite": {
-        "type": "account",
-        "ref": "3LoAYHuSd7Gh8d7RTFnhvYtiTiefdZ5ByamU42vkzd76"
-      }
-    },
-    {
       "address": "G63T88bCy9Z76d4w7C3hkDhWonvQeKBPKba2eKPrxQPN",
       "balance": 1624.499,
       "pct": 0.000387,
-      "rank": 91,
+      "rank": 87,
       "type": "lp",
       "type_basis": "Raydium — Raydium CLMM — TOKE vault -- liquidity, not a personal holder",
       "pool": "Liquidity Pool · Raydium",
@@ -2269,7 +2173,7 @@
       "address": "CyYTFCsksVA2dVqfxypuE99a4bpmsff2AGvH9heVDNgR",
       "balance": 1529.831,
       "pct": 0.000364,
-      "rank": 92,
+      "rank": 88,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2293,7 +2197,7 @@
       "address": "5C4y6Yck6EGcAB728DbvgwWsWRwuxhKkCKiYXbzrYDQK",
       "balance": 1342.138,
       "pct": 0.00032,
-      "rank": 93,
+      "rank": 89,
       "type": "lp",
       "type_basis": "Orca — Orca Whirlpool — TOKE vault -- liquidity, not a personal holder",
       "pool": "Liquidity Pool · Orca",
@@ -2315,7 +2219,7 @@
       "address": "3JjxgCSDZsbzqW3TnoeuC83azgpHexiAZ1tvKZRipgRU",
       "balance": 1233.171,
       "pct": 0.000294,
-      "rank": 94,
+      "rank": 90,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2339,7 +2243,7 @@
       "address": "GL75PPxY9333e8pDSYmSXLhzs1K4HSqVPnhJiWbEbLZg",
       "balance": 1232.374,
       "pct": 0.000293,
-      "rank": 95,
+      "rank": 91,
       "type": "lp",
       "type_basis": "Meteora — Meteora DLMM — TOKE vault -- liquidity, not a personal holder",
       "pool": "Liquidity Pool · Meteora",
@@ -2361,7 +2265,7 @@
       "address": "D15QGgPSY1nvAnZvthsdrjQLLBfd7gNtK3EPTSSdLpKQ",
       "balance": 1206.03,
       "pct": 0.000287,
-      "rank": 96,
+      "rank": 92,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2382,34 +2286,10 @@
       }
     },
     {
-      "address": "HU23r7UoZbqTUuh3vA7emAGztFtqwTeVips789vqxxBw",
-      "balance": 1078.886,
-      "pct": 0.000257,
-      "rank": 97,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2024-01-15",
-      "age_days": 1066,
-      "cite": {
-        "type": "account",
-        "ref": "HU23r7UoZbqTUuh3vA7emAGztFtqwTeVips789vqxxBw"
-      }
-    },
-    {
       "address": "8iCxDXSnsdvWszSwsF4yWFaMHePxJkr3U7796KgQKr5D",
       "balance": 1066.549,
       "pct": 0.000254,
-      "rank": 98,
+      "rank": 93,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2431,34 +2311,10 @@
       }
     },
     {
-      "address": "CapuXNQoDviLvU1PxFiizLgPNQCxrsag1uMeyk6zLVps",
-      "balance": 1043.937,
-      "pct": 0.000249,
-      "rank": 99,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2023-08-02",
-      "age_days": 1232,
-      "cite": {
-        "type": "account",
-        "ref": "CapuXNQoDviLvU1PxFiizLgPNQCxrsag1uMeyk6zLVps"
-      }
-    },
-    {
       "address": "BukMG6otjo5dDiSu7P9gjRc2SDK8wwaKTA5ytotYgrj9",
       "balance": 919.587,
       "pct": 0.000219,
-      "rank": 100,
+      "rank": 94,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2480,7 +2336,7 @@
       "address": "CSa459TRfkAeJ1Z43GDuZhFxtYVX5QTzK83shq2JQTUe",
       "balance": 919.587,
       "pct": 0.000219,
-      "rank": 101,
+      "rank": 95,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2499,80 +2355,10 @@
       }
     },
     {
-      "address": "GP8StUXNYSZjPikyRsvkTbvRV1GBxMErb59cpeCJnDf1",
-      "balance": 845.207,
-      "pct": 0.000201,
-      "rank": 102,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [],
-      "first_seen": "2024-01-14",
-      "age_days": 1067,
-      "cite": {
-        "type": "account",
-        "ref": "GP8StUXNYSZjPikyRsvkTbvRV1GBxMErb59cpeCJnDf1"
-      }
-    },
-    {
-      "address": "9nnLbotNTcUhvbrsA6Mdkx45Sm82G35zo28AqUvjExn8",
-      "balance": 790.809,
-      "pct": 0.000188,
-      "rank": 103,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2023-08-05",
-      "age_days": 1229,
-      "cite": {
-        "type": "account",
-        "ref": "9nnLbotNTcUhvbrsA6Mdkx45Sm82G35zo28AqUvjExn8"
-      }
-    },
-    {
-      "address": "6LXutJvKUw8Q5ue2gCgKHQdAN4suWW8awzFVC6XCguFx",
-      "balance": 632.27,
-      "pct": 0.000151,
-      "rank": 104,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2023-08-04",
-      "age_days": 1230,
-      "cite": {
-        "type": "account",
-        "ref": "6LXutJvKUw8Q5ue2gCgKHQdAN4suWW8awzFVC6XCguFx"
-      }
-    },
-    {
       "address": "Hd1HTDwEqFQbaFhrcUjmWdshEjNJCjQZiUt9uDgLmCdU",
       "balance": 526.191,
       "pct": 0.000125,
-      "rank": 105,
+      "rank": 96,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2595,58 +2381,10 @@
       }
     },
     {
-      "address": "BQ72nSv9f3PRyRKCBnHLVrerrv37CYTHm5h3s9VSGQDV",
-      "balance": 492.322,
-      "pct": 0.000117,
-      "rank": 106,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2023-08-04",
-      "age_days": 1230,
-      "cite": {
-        "type": "account",
-        "ref": "BQ72nSv9f3PRyRKCBnHLVrerrv37CYTHm5h3s9VSGQDV"
-      }
-    },
-    {
-      "address": "3CgvbiM3op4vjrrjH2zcrQUwsqh5veNVRjFCB9N6sRoD",
-      "balance": 477.414,
-      "pct": 0.000114,
-      "rank": 107,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2024-01-15",
-      "age_days": 1066,
-      "cite": {
-        "type": "account",
-        "ref": "3CgvbiM3op4vjrrjH2zcrQUwsqh5veNVRjFCB9N6sRoD"
-      }
-    },
-    {
       "address": "5DFotm6azrsyXsmwGwNyNtoKZCcTgB6LNPbRL9y7dxL9",
       "balance": 420.69,
       "pct": 0.0001,
-      "rank": 108,
+      "rank": 97,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2668,7 +2406,7 @@
       "address": "6LTqLbwcy1gKrtkgusR7o1f5YysvJnq8VumbnkHuqkEP",
       "balance": 420.0,
       "pct": 0.0001,
-      "rank": 109,
+      "rank": 98,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2690,7 +2428,7 @@
       "address": "6Y6TadDs1iuzztYe2QrkapLwkfFgJZCWYMsJ5PhsKFAC",
       "balance": 420.0,
       "pct": 0.0001,
-      "rank": 110,
+      "rank": 99,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2712,7 +2450,7 @@
       "address": "ADLgoNgR4Tfa5xYY2R32L8GnrpCBoJKS7xwyd1xnQMEn",
       "balance": 420.0,
       "pct": 0.0001,
-      "rank": 111,
+      "rank": 100,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2734,7 +2472,7 @@
       "address": "EvRz8ERwcnBn4YN3iFj1LT6621euqt6BC4ZupwSJeZcb",
       "balance": 323.63,
       "pct": 7.7e-05,
-      "rank": 112,
+      "rank": 101,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2758,82 +2496,10 @@
       }
     },
     {
-      "address": "6U91aKa8pmMxkJwBCfPTmUEfZi6dHe7DcFq2ALvB2tbB",
-      "balance": 287.93,
-      "pct": 6.9e-05,
-      "rank": 113,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2023-08-03",
-      "age_days": 1231,
-      "cite": {
-        "type": "account",
-        "ref": "6U91aKa8pmMxkJwBCfPTmUEfZi6dHe7DcFq2ALvB2tbB"
-      }
-    },
-    {
-      "address": "DSN3j1ykL3obAVNv7ZX49VsFCPe4LqzxHnmtLiPwY6xg",
-      "balance": 132.88,
-      "pct": 3.2e-05,
-      "rank": 114,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2024-01-15",
-      "age_days": 1066,
-      "cite": {
-        "type": "account",
-        "ref": "DSN3j1ykL3obAVNv7ZX49VsFCPe4LqzxHnmtLiPwY6xg"
-      }
-    },
-    {
-      "address": "4xDsmeTWPNjgSVSS1VTfzFq3iHZhp77ffPkAmkZkdu71",
-      "balance": 118.772,
-      "pct": 2.8e-05,
-      "rank": 115,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2023-08-03",
-      "age_days": 1231,
-      "cite": {
-        "type": "account",
-        "ref": "4xDsmeTWPNjgSVSS1VTfzFq3iHZhp77ffPkAmkZkdu71"
-      }
-    },
-    {
       "address": "71c746kezHHTtEUaMuNByXxcp8qJ6qetiuffQGB8p47F",
       "balance": 108.762,
       "pct": 2.6e-05,
-      "rank": 116,
+      "rank": 102,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2855,7 +2521,7 @@
       "address": "Hh1XASEhhnAUiNBTSrvy1oHVxV2mCnXpnK8da2ksZJ98",
       "balance": 104.363,
       "pct": 2.5e-05,
-      "rank": 117,
+      "rank": 103,
       "type": "lp",
       "type_basis": "Meteora — Meteora DLMM — TOKE vault -- liquidity, not a personal holder",
       "pool": "Liquidity Pool · Meteora",
@@ -2874,58 +2540,10 @@
       }
     },
     {
-      "address": "GGztQqQ6pCPaJQnNpXBgELr5cs3WwDakRbh1iEMzjgSJ",
-      "balance": 100.324,
-      "pct": 2.4e-05,
-      "rank": 118,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2023-08-04",
-      "age_days": 1230,
-      "cite": {
-        "type": "account",
-        "ref": "GGztQqQ6pCPaJQnNpXBgELr5cs3WwDakRbh1iEMzjgSJ"
-      }
-    },
-    {
-      "address": "2MFoS3MPtvyQ4Wh4M9pdfPjz6UhVoNbFbGJAskCPCj3h",
-      "balance": 68.794,
-      "pct": 1.6e-05,
-      "rank": 119,
-      "type": "lp",
-      "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [
-        "dank"
-      ],
-      "first_seen": "2023-08-02",
-      "age_days": 1232,
-      "cite": {
-        "type": "account",
-        "ref": "2MFoS3MPtvyQ4Wh4M9pdfPjz6UhVoNbFbGJAskCPCj3h"
-      }
-    },
-    {
       "address": "4vds2WZaa1jpxMvuG6ujBnjQV7MoMx8WS17pmdQqd87u",
       "balance": 19.0,
       "pct": 5e-06,
-      "rank": 120,
+      "rank": 104,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2950,7 +2568,7 @@
       "address": "ESuvjvsQtjuxC4XGsDeMhx8Wp5yjQcCFGncGhupcJbg8",
       "balance": 10.975,
       "pct": 3e-06,
-      "rank": 121,
+      "rank": 105,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2974,7 +2592,7 @@
       "address": "9chn1NHGuNj2SKRtFPC7WLKuK1yazgG1Fx72jouDk6gh",
       "balance": 1.0,
       "pct": 0.0,
-      "rank": 122,
+      "rank": 106,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -2996,7 +2614,7 @@
       "address": "38jq7W7HA3YUJ5zj5PaUwP6yNrVpp1YAWKg1tYTfxK17",
       "balance": 0.929,
       "pct": 0.0,
-      "rank": 123,
+      "rank": 107,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -3021,7 +2639,7 @@
       "address": "mq6Z9eA9TMQXNrsTpzxEq2VSHbuivWSNA8i67hD8yjW",
       "balance": 0.4,
       "pct": 0.0,
-      "rank": 124,
+      "rank": 108,
       "type": "lp",
       "type_basis": "Meteora — Meteora DLMM — TOKE vault -- liquidity, not a personal holder",
       "pool": "Liquidity Pool · Meteora",
@@ -3043,7 +2661,7 @@
       "address": "EZvyYN1Q98yPJXh8FCTx94ZYFeo6wtJ544hKdAF72QyU",
       "balance": 0.202,
       "pct": 0.0,
-      "rank": 125,
+      "rank": 109,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -3067,7 +2685,7 @@
       "address": "9RknqkTvTac1dn2x42zDkePy3UV2V7rRHgo2Q4XUnUHf",
       "balance": 0.089,
       "pct": 0.0,
-      "rank": 126,
+      "rank": 110,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -3089,7 +2707,7 @@
       "address": "HxnhAmD7ZhGgqWM3t2Mv9dzv6xvQxAZZp1LnAK7MSmP4",
       "balance": 0.029,
       "pct": 0.0,
-      "rank": 127,
+      "rank": 111,
       "type": "holder",
       "type_basis": "top holder | SuperToke brand wallet -- NOT an official treasury",
       "pool": null,
@@ -3116,7 +2734,7 @@
       "address": "G1mnQHKX5TP7oqdSBFTrjwb1wnH62tg9EhaTScVXmMpc",
       "balance": 0.016,
       "pct": 0.0,
-      "rank": 128,
+      "rank": 112,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
@@ -3138,7 +2756,7 @@
       "address": "7BgXHAFmQWNy1vHqVpfC2fyUZ52DP2dsjsMhHAngpD5s",
       "balance": 0.013,
       "pct": 0.0,
-      "rank": 129,
+      "rank": 113,
       "type": "lp",
       "type_basis": "Orca — Orca Whirlpool — TOKE vault -- liquidity, not a personal holder",
       "pool": "Liquidity Pool · Orca",
@@ -3160,7 +2778,7 @@
       "address": "3nMNd89AxwHUa1AFvQGqohRkxFEQsTsgiEyEyqXFHyyH",
       "balance": 0.006,
       "pct": 0.0,
-      "rank": 130,
+      "rank": 114,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -3184,7 +2802,7 @@
       "address": "4hnBkxpXUNK2ukEChKwSysXZNYfgP28o2t9u418auoAz",
       "balance": 0.001,
       "pct": 0.0,
-      "rank": 131,
+      "rank": 115,
       "type": "lp",
       "type_basis": "Pool vault authority (off-curve PDA) -- liquidity, not a personal holder",
       "pool": "Liquidity Pool",
