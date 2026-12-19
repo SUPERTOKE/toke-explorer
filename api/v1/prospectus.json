@@ -1,10 +1,10 @@
 {
  "dataset": "prospectus",
  "version": "v1",
- "as_of": "2026-12-18T17:44:19Z",
+ "as_of": "2026-12-19T04:33:04Z",
  "chain": "solana-mainnet",
  "visibility": "l2",
- "generated": "2026-12-18T17:48:29Z",
+ "generated": "2026-12-19T05:34:31Z",
  "source": {
   "pipeline": "build_prospectus.py",
   "inputs": [
@@ -45,7 +45,7 @@
   "token_as_of": null
  },
  "holders": {
-  "universe": 22804,
+  "universe": 22805,
   "holders": 12902,
   "with_domains": {
    "total": 325,
@@ -53,50 +53,50 @@
    "ans": 77
   },
   "concentration_all": {
-   "top10_pct": 60.25,
+   "top10_pct": 60.26,
    "top50_pct": 94.04,
    "top100_pct": 96.25
   },
   "concentration_people": {
-   "top10_pct": 23.69,
-   "top50_pct": 48.68,
-   "top100_pct": 50.16
+   "top10_pct": 23.67,
+   "top50_pct": 48.66,
+   "top100_pct": 50.14
   },
   "class_pct": {
-   "liquidity-pool": 37.45,
+   "liquidity-pool": 37.46,
    "treasury-gov": 7.6,
    "program": 1.46,
-   "top100-people": 50.16,
+   "top100-people": 50.14,
    "rest": 3.34
   },
   "class_toke": {
-   "liquidity-pool": 157153805.884,
+   "liquidity-pool": 157205781.696,
    "treasury-gov": 31885911.436,
    "program": 6130580.952,
-   "top100-people": 210505255.855,
+   "top100-people": 210453280.043,
    "rest": 14015893.654
   },
   "growth": {
    "1d": {
     "holders_then": 12902,
-    "wallets_then": 22803,
-    "new_wallets": 1,
-    "legs_added": 74,
-    "cutoff": "2026-12-17T17:44:19Z"
+    "wallets_then": 22805,
+    "new_wallets": 0,
+    "legs_added": 97,
+    "cutoff": "2026-12-18T04:33:04Z"
    },
    "7d": {
     "holders_then": 12909,
-    "wallets_then": 22783,
-    "new_wallets": 21,
-    "legs_added": 464,
-    "cutoff": "2026-12-11T17:44:19Z"
+    "wallets_then": 22787,
+    "new_wallets": 18,
+    "legs_added": 513,
+    "cutoff": "2026-12-12T04:33:04Z"
    },
    "30d": {
     "holders_then": 12936,
     "wallets_then": 22743,
-    "new_wallets": 61,
-    "legs_added": 2327,
-    "cutoff": "2026-11-18T17:44:19Z"
+    "new_wallets": 62,
+    "legs_added": 2378,
+    "cutoff": "2026-11-19T04:33:04Z"
    }
   }
  },
@@ -203,8 +203,8 @@
   "members": {
    "wallets": 79,
    "holding": 43,
-   "balance": 95727090.666,
-   "pct": 22.8089,
+   "balance": 95675114.854,
+   "pct": 22.7965,
    "proposals": 6,
    "basis": "every wallet that cast a vote in a McToken DAO proposal on Realms, excluding council/governance wallets; aggregate only"
   }
