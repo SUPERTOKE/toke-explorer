@@ -1,7 +1,7 @@
 {
   "dataset": "holders_all",
   "version": "v1",
-  "as_of": "2026-12-19T04:33:04Z",
+  "as_of": "2026-12-19T15:34:39Z",
   "chain": "solana-mainnet",
   "source": {
     "derived_from": [
@@ -20,8 +20,8 @@
   "data": [
     {
       "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
-      "balance": 78002772.936,
-      "pct": 18.572086,
+      "balance": 78000840.414,
+      "pct": 18.571626,
       "rank": 1,
       "type": "lp",
       "sns": null,
@@ -650,8 +650,8 @@
     },
     {
       "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
-      "balance": 3153442.517,
-      "pct": 0.75082,
+      "balance": 3155375.039,
+      "pct": 0.75128,
       "rank": 30,
       "type": "lp",
       "sns": null,
@@ -226711,7 +226711,7 @@
       }
     },
     {
-      "address": "7r1BRMaNxeMurdL1fZrKT1WmykwSWTKRCadjZw85DCaP",
+      "address": "68kKGBs5wDqUujFLo1vm3Aj515sfpAjWCm4PAHep8FA4",
       "balance": 400.69,
       "pct": 9.5e-05,
       "rank": 12583,
@@ -226721,11 +226721,11 @@
         "mcvoter"
       ],
       "cohorts": [],
-      "first_seen": "2023-09-25",
-      "age_days": 1181,
+      "first_seen": "2026-12-19",
+      "age_days": 0,
       "cite": {
         "type": "account",
-        "ref": "7r1BRMaNxeMurdL1fZrKT1WmykwSWTKRCadjZw85DCaP"
+        "ref": "68kKGBs5wDqUujFLo1vm3Aj515sfpAjWCm4PAHep8FA4"
       }
     },
     {
