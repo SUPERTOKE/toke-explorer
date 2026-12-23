@@ -1,7 +1,7 @@
 {
   "dataset": "holders",
   "version": "v1",
-  "as_of": "2026-12-23T03:15:51Z",
+  "as_of": "2026-12-23T18:30:42Z",
   "chain": "solana-mainnet",
   "source": {
     "derived_from": [
@@ -20,8 +20,8 @@
   "data": [
     {
       "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
-      "balance": 78003597.175,
-      "pct": 18.572282,
+      "balance": 77998625.721,
+      "pct": 18.571098,
       "rank": 1,
       "type": "lp",
       "type_basis": "Meteora DYN2 SOL pool -- liquidity, not a personal holder",
@@ -801,8 +801,8 @@
     },
     {
       "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
-      "balance": 2585753.25,
-      "pct": 0.615655,
+      "balance": 2590724.704,
+      "pct": 0.616839,
       "rank": 31,
       "type": "lp",
       "type_basis": "Raydium — Raydium AMM v4 authority -- liquidity, not a personal holder",
@@ -2680,32 +2680,10 @@
       }
     },
     {
-      "address": "mq6Z9eA9TMQXNrsTpzxEq2VSHbuivWSNA8i67hD8yjW",
-      "balance": 0.4,
+      "address": "EZvyYN1Q98yPJXh8FCTx94ZYFeo6wtJ544hKdAF72QyU",
+      "balance": 0.853,
       "pct": 0.0,
       "rank": 110,
-      "type": "lp",
-      "type_basis": "Meteora — Meteora DLMM — TOKE vault -- liquidity, not a personal holder",
-      "pool": "Liquidity Pool · Meteora",
-      "pair": null,
-      "sns": null,
-      "domains": [],
-      "badges": [
-        "sub-1-toke"
-      ],
-      "cohorts": [],
-      "first_seen": "2025-01-01",
-      "age_days": 721,
-      "cite": {
-        "type": "account",
-        "ref": "mq6Z9eA9TMQXNrsTpzxEq2VSHbuivWSNA8i67hD8yjW"
-      }
-    },
-    {
-      "address": "EZvyYN1Q98yPJXh8FCTx94ZYFeo6wtJ544hKdAF72QyU",
-      "balance": 0.202,
-      "pct": 0.0,
-      "rank": 111,
       "type": "holder",
       "type_basis": "default -- holds TOKE; no further claim",
       "pool": null,
@@ -2723,6 +2701,28 @@
       "cite": {
         "type": "account",
         "ref": "EZvyYN1Q98yPJXh8FCTx94ZYFeo6wtJ544hKdAF72QyU"
+      }
+    },
+    {
+      "address": "mq6Z9eA9TMQXNrsTpzxEq2VSHbuivWSNA8i67hD8yjW",
+      "balance": 0.4,
+      "pct": 0.0,
+      "rank": 111,
+      "type": "lp",
+      "type_basis": "Meteora — Meteora DLMM — TOKE vault -- liquidity, not a personal holder",
+      "pool": "Liquidity Pool · Meteora",
+      "pair": null,
+      "sns": null,
+      "domains": [],
+      "badges": [
+        "sub-1-toke"
+      ],
+      "cohorts": [],
+      "first_seen": "2025-01-01",
+      "age_days": 721,
+      "cite": {
+        "type": "account",
+        "ref": "mq6Z9eA9TMQXNrsTpzxEq2VSHbuivWSNA8i67hD8yjW"
       }
     },
     {
