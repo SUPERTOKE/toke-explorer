@@ -1,10 +1,10 @@
 {
  "dataset": "prospectus",
  "version": "v1",
- "as_of": "2026-12-24T23:48:38Z",
+ "as_of": "2026-12-25T16:08:06Z",
  "chain": "solana-mainnet",
  "visibility": "l2",
- "generated": "2026-12-25T06:35:50Z",
+ "generated": "2026-12-25T18:53:11Z",
  "source": {
   "pipeline": "build_prospectus.py",
   "inputs": [
@@ -45,7 +45,7 @@
   "token_as_of": null
  },
  "holders": {
-  "universe": 22816,
+  "universe": 22817,
   "holders": 12898,
   "with_domains": {
    "total": 323,
@@ -53,9 +53,9 @@
    "ans": 77
   },
   "concentration_all": {
-   "top10_pct": 60.27,
-   "top50_pct": 93.94,
-   "top100_pct": 96.24
+   "top10_pct": 60.26,
+   "top50_pct": 93.93,
+   "top100_pct": 96.22
   },
   "concentration_people": {
    "top10_pct": 23.67,
@@ -63,40 +63,40 @@
    "top100_pct": 50.26
   },
   "class_pct": {
-   "liquidity-pool": 37.34,
+   "liquidity-pool": 37.32,
    "treasury-gov": 7.6,
    "program": 1.46,
    "top100-people": 50.26,
-   "rest": 3.35
+   "rest": 3.36
   },
   "class_toke": {
-   "liquidity-pool": 156694352.856,
+   "liquidity-pool": 156639372.237,
    "treasury-gov": 31885911.436,
    "program": 6130580.952,
-   "top100-people": 210922432.475,
-   "rest": 14057749.372
+   "top100-people": 210926006.525,
+   "rest": 14109155.941
   },
   "growth": {
    "1d": {
-    "holders_then": 12901,
-    "wallets_then": 22813,
-    "new_wallets": 3,
-    "legs_added": 61,
-    "cutoff": "2026-12-23T23:48:38Z"
+    "holders_then": 12899,
+    "wallets_then": 22816,
+    "new_wallets": 1,
+    "legs_added": 37,
+    "cutoff": "2026-12-24T16:08:06Z"
    },
    "7d": {
     "holders_then": 12901,
-    "wallets_then": 22803,
-    "new_wallets": 13,
-    "legs_added": 460,
-    "cutoff": "2026-12-17T23:48:38Z"
+    "wallets_then": 22805,
+    "new_wallets": 12,
+    "legs_added": 448,
+    "cutoff": "2026-12-18T16:08:06Z"
    },
    "30d": {
     "holders_then": 12934,
-    "wallets_then": 22754,
-    "new_wallets": 62,
-    "legs_added": 2280,
-    "cutoff": "2026-11-24T23:48:38Z"
+    "wallets_then": 22757,
+    "new_wallets": 60,
+    "legs_added": 2238,
+    "cutoff": "2026-11-25T16:08:06Z"
    }
   }
  },
