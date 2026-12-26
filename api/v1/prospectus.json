@@ -1,10 +1,10 @@
 {
  "dataset": "prospectus",
  "version": "v1",
- "as_of": "2026-12-26T04:22:32Z",
+ "as_of": "2026-12-26T16:16:52Z",
  "chain": "solana-mainnet",
  "visibility": "l2",
- "generated": "2026-12-26T06:17:22Z",
+ "generated": "2026-12-26T17:47:25Z",
  "source": {
   "pipeline": "build_prospectus.py",
   "inputs": [
@@ -32,7 +32,7 @@
   "symbol": "TOKE",
   "decimals": 3,
   "max_supply": 420000069.0,
-  "current_supply": 419691027.091,
+  "current_supply": 419691026.023,
   "burned": 301673.04,
   "burned_pct": 0.0718,
   "authorities": {
@@ -45,7 +45,7 @@
   "token_as_of": null
  },
  "holders": {
-  "universe": 22818,
+  "universe": 22820,
   "holders": 12898,
   "with_domains": {
    "total": 323,
@@ -53,9 +53,9 @@
    "ans": 77
   },
   "concentration_all": {
-   "top10_pct": 60.26,
-   "top50_pct": 93.93,
-   "top100_pct": 96.22
+   "top10_pct": 60.51,
+   "top50_pct": 94.05,
+   "top100_pct": 96.25
   },
   "concentration_people": {
    "top10_pct": 23.67,
@@ -63,40 +63,40 @@
    "top100_pct": 50.26
   },
   "class_pct": {
-   "liquidity-pool": 37.32,
-   "treasury-gov": 7.6,
+   "liquidity-pool": 37.58,
+   "treasury-gov": 7.34,
    "program": 1.46,
    "top100-people": 50.26,
    "rest": 3.36
   },
   "class_toke": {
-   "liquidity-pool": 156639372.237,
-   "treasury-gov": 31885911.436,
+   "liquidity-pool": 157738485.802,
+   "treasury-gov": 30786786.636,
    "program": 6130580.952,
    "top100-people": 210926006.525,
-   "rest": 14109155.941
+   "rest": 14109166.108
   },
   "growth": {
    "1d": {
-    "holders_then": 12898,
+    "holders_then": 12897,
     "wallets_then": 22817,
-    "new_wallets": 1,
-    "legs_added": 34,
-    "cutoff": "2026-12-25T04:22:32Z"
+    "new_wallets": 3,
+    "legs_added": 50,
+    "cutoff": "2026-12-25T16:16:52Z"
    },
    "7d": {
-    "holders_then": 12901,
+    "holders_then": 12900,
     "wallets_then": 22806,
-    "new_wallets": 12,
-    "legs_added": 385,
-    "cutoff": "2026-12-19T04:22:32Z"
+    "new_wallets": 14,
+    "legs_added": 398,
+    "cutoff": "2026-12-19T16:16:52Z"
    },
    "30d": {
-    "holders_then": 12934,
+    "holders_then": 12933,
     "wallets_then": 22757,
-    "new_wallets": 61,
-    "legs_added": 2204,
-    "cutoff": "2026-11-26T04:22:32Z"
+    "new_wallets": 63,
+    "legs_added": 2240,
+    "cutoff": "2026-11-26T16:16:52Z"
    }
   }
  },
@@ -134,8 +134,8 @@
     "name": "Align org wallet \u2014 DAO treasury",
     "protocol": "Align",
     "confidence": "corroborated",
-    "balance": 1099124.8,
-    "pct": 0.2619,
+    "balance": 0.0,
+    "pct": 0.0,
     "flow_30d": {
      "in": 0.0,
      "out": 0.0,
@@ -191,8 +191,8 @@
     "tier": 2
    }
   ],
-  "total_balance": 31885911.436,
-  "total_pct": 7.5975,
+  "total_balance": 30786786.636,
+  "total_pct": 7.3356,
   "flows_window_days": 30,
   "policy": null,
   "tiers": {
