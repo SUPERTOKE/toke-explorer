@@ -1,7 +1,7 @@
 {
   "dataset": "holders_all",
   "version": "v1",
-  "as_of": "2026-12-26T16:16:52Z",
+  "as_of": "2026-12-26T20:24:43Z",
   "chain": "solana-mainnet",
   "source": {
     "derived_from": [
@@ -20,8 +20,8 @@
   "data": [
     {
       "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
-      "balance": 79081980.451,
-      "pct": 18.82904,
+      "balance": 78965980.594,
+      "pct": 18.801421,
       "rank": 1,
       "type": "lp",
       "sns": null,
@@ -668,8 +668,8 @@
     },
     {
       "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
-      "balance": 2638412.357,
-      "pct": 0.628193,
+      "balance": 2754778.956,
+      "pct": 0.6559,
       "rank": 31,
       "type": "lp",
       "sns": null,
@@ -1698,8 +1698,8 @@
     },
     {
       "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
-      "balance": 119851.629,
-      "pct": 0.028536,
+      "balance": 119424.532,
+      "pct": 0.028434,
       "rank": 86,
       "type": "lp",
       "sns": null,
@@ -39543,10 +39543,28 @@
       }
     },
     {
+      "address": "AxVps77nxTg9gdhijALRAMsAUR7DCEAUYKYUVW8jZZea",
+      "balance": 934.356,
+      "pct": 0.000222,
+      "rank": 2185,
+      "type": "holder",
+      "sns": null,
+      "badges": [
+        "mcvoter"
+      ],
+      "cohorts": [],
+      "first_seen": "2024-05-02",
+      "age_days": 968,
+      "cite": {
+        "type": "account",
+        "ref": "AxVps77nxTg9gdhijALRAMsAUR7DCEAUYKYUVW8jZZea"
+      }
+    },
+    {
       "address": "7ws6w11TjifvSGqtLXGu2sMvFkVrqGMz2jRZJo1KWo9J",
       "balance": 927.408,
       "pct": 0.000221,
-      "rank": 2185,
+      "rank": 2186,
       "type": "holder",
       "sns": null,
       "badges": [
@@ -39564,7 +39582,7 @@
       "address": "BukMG6otjo5dDiSu7P9gjRc2SDK8wwaKTA5ytotYgrj9",
       "balance": 919.587,
       "pct": 0.000219,
-      "rank": 2186,
+      "rank": 2187,
       "type": "lp",
       "sns": null,
       "badges": [
@@ -39582,7 +39600,7 @@
       "address": "CSa459TRfkAeJ1Z43GDuZhFxtYVX5QTzK83shq2JQTUe",
       "balance": 919.587,
       "pct": 0.000219,
-      "rank": 2187,
+      "rank": 2188,
       "type": "lp",
       "sns": null,
       "badges": [
@@ -39600,7 +39618,7 @@
       "address": "DCmoPFwp5CYrygPmgvrpTshUGh2PyGCPMuC42xwUBJLV",
       "balance": 900.0,
       "pct": 0.000214,
-      "rank": 2188,
+      "rank": 2189,
       "type": "holder",
       "sns": null,
       "badges": [
@@ -39618,7 +39636,7 @@
       "address": "EMkJ3F71bGSPHMyEpo2Q46QU14jUBwhuRUt4xAaUuYzb",
       "balance": 883.649,
       "pct": 0.00021,
-      "rank": 2189,
+      "rank": 2190,
       "type": "holder",
       "sns": null,
       "badges": [
@@ -39630,24 +39648,6 @@
       "cite": {
         "type": "account",
         "ref": "EMkJ3F71bGSPHMyEpo2Q46QU14jUBwhuRUt4xAaUuYzb"
-      }
-    },
-    {
-      "address": "AxVps77nxTg9gdhijALRAMsAUR7DCEAUYKYUVW8jZZea",
-      "balance": 874.482,
-      "pct": 0.000208,
-      "rank": 2190,
-      "type": "holder",
-      "sns": null,
-      "badges": [
-        "mcvoter"
-      ],
-      "cohorts": [],
-      "first_seen": "2024-05-02",
-      "age_days": 968,
-      "cite": {
-        "type": "account",
-        "ref": "AxVps77nxTg9gdhijALRAMsAUR7DCEAUYKYUVW8jZZea"
       }
     },
     {
@@ -40228,7 +40228,7 @@
     },
     {
       "address": "H9huJAXQY8DsfW4qfsF9kMxZPZgtE9j1WwhmacR3nWBi",
-      "balance": 695.755,
+      "balance": 696.236,
       "pct": 0.000166,
       "rank": 2223,
       "type": "holder",
