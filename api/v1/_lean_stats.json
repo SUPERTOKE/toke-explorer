@@ -1,8 +1,8 @@
 {
-  "universe": 22831,
+  "universe": 22832,
   "holders": 12897,
-  "as_of": "2026-12-30T19:33:45Z",
-  "lag_hours_at_build": 0.2,
+  "as_of": "2026-12-31T04:28:27Z",
+  "lag_hours_at_build": 2.5,
   "max_legs": 194050,
   "first_block_time": "2023-06-22T18:03:43Z"
 }
