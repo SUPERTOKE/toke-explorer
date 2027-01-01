@@ -1,10 +1,10 @@
 {
  "dataset": "prospectus",
  "version": "v1",
- "as_of": "2026-12-31T20:24:20Z",
+ "as_of": "2027-01-01T17:21:37Z",
  "chain": "solana-mainnet",
  "visibility": "l2",
- "generated": "2027-01-01T07:18:45Z",
+ "generated": "2027-01-01T20:07:05Z",
  "source": {
   "pipeline": "build_prospectus.py",
   "inputs": [
@@ -53,7 +53,7 @@
    "ans": 77
   },
   "concentration_all": {
-   "top10_pct": 60.48,
+   "top10_pct": 60.47,
    "top50_pct": 94.05,
    "top100_pct": 96.25
   },
@@ -79,24 +79,24 @@
   "growth": {
    "1d": {
     "holders_then": 12896,
-    "wallets_then": 22831,
-    "new_wallets": 8,
-    "legs_added": 110,
-    "cutoff": "2026-12-30T20:24:20Z"
+    "wallets_then": 22839,
+    "new_wallets": 0,
+    "legs_added": 25,
+    "cutoff": "2026-12-31T17:21:37Z"
    },
    "7d": {
-    "holders_then": 12897,
-    "wallets_then": 22816,
-    "new_wallets": 23,
-    "legs_added": 373,
-    "cutoff": "2026-12-24T20:24:20Z"
+    "holders_then": 12896,
+    "wallets_then": 22817,
+    "new_wallets": 22,
+    "legs_added": 368,
+    "cutoff": "2026-12-25T17:21:37Z"
    },
    "30d": {
-    "holders_then": 12931,
-    "wallets_then": 22762,
-    "new_wallets": 77,
-    "legs_added": 2400,
-    "cutoff": "2026-12-01T20:24:20Z"
+    "holders_then": 12929,
+    "wallets_then": 22765,
+    "new_wallets": 74,
+    "legs_added": 2404,
+    "cutoff": "2026-12-02T17:21:37Z"
    }
   }
  },
