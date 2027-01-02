@@ -3,9 +3,9 @@
   "publish_allowed": true,
   "flow_reconciled": false,
   "scope": "verified: complete wallet listing + exact current balances + freshness. DAO/treasury transfer-flow history is a documented, in-progress reconciliation.",
-  "generated": "2027-01-01T20:07:13.881189Z",
-  "as_of": "2027-01-01T17:21:37Z",
-  "lag_hours": 2.73,
+  "generated": "2027-01-02T06:56:16.673901Z",
+  "as_of": "2027-01-02T01:38:20Z",
+  "lag_hours": 5.27,
   "gating": [
     {
       "check": "I1 genesis mint",
